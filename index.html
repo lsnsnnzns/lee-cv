@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Li Zonglin - Digital Marketing Specialist | Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            color: #333;
+            line-height: 1.8;
+            background-color: #f8f9fa;
+        }
+        
+        /* 顶部导航栏 */
+        .header {
+            background: linear-gradient(135deg, #2649B2 0%, #4A74F3 100%);
+            color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .nav-container {
+            max-width: 1312px;
+            margin: 0 auto;
+            padding: 20px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 22px;
+            font-weight: 600;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .nav-menu {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+        
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: opacity 0.3s;
+            font-weight: 500;
+        }
+        
+        .nav-menu a:hover {
+            opacity: 0.8;
+        }
+        
+        /* 个人信息头部 */
+        .profile-header {
+            background: linear-gradient(135deg, #4A74F3 0%, #8E7DE3 100%);
+            color: white;
+            padding: 60px 30px;
+            text-align: center;
+        }
+        
+        .profile-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .profile-name {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        
+        .profile-title {
+            font-size: 24px;
+            font-weight: 300;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            font-size: 16px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .cta-buttons {
+            margin-top: 35px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        /* 主内容区域 */
+        .main-container {
+            max-width: 1312px;
+            margin: 0 auto;
+            padding: 50px 30px;
+        }
+        
+        .content-wrapper {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        /* 内容卡片 */
+        .content-card {
+            background-color: white;
+            padding: 45px 50px;
+            border-radius: 15px;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            font-size: 28px;
+            color: #2649B2;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #4A74F3;
+            font-weight: 600;
+        }
+        
+        .section-subtitle {
+            font-size: 20px;
+            color: #4A74F3;
+            margin: 30px 0 15px;
+            font-weight: 600;
+        }
+        
+        .text-content {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+        
+        .text-highlight {
+            color: #2649B2;
+            font-weight: 600;
+        }
+        
+        /* 核心能力标签 */
+        .competencies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+        
+        .competency-tag {
+            background: linear-gradient(135deg, #D4D9F0 0%, #B5C4E8 100%);
+            color: #2649B2;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        /* 工作经验卡片 */
+        .experience-item {
+            margin-bottom: 40px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .experience-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .job-header {
+            margin-bottom: 20px;
+        }
+        
+        .job-title {
+            font-size: 22px;
+            color: #2649B2;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        
+        .job-company {
+            font-size: 18px;
+            color: #333;
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+        
+        .job-period {
+            font-size: 14px;
+            color: #999;
+            font-style: italic;
+        }
+        
+        .responsibility-category {
+            font-size: 17px;
+            color: #4A74F3;
+            font-weight: 600;
+            margin: 20px 0 10px;
+        }
+        
+        ul {
+            margin: 10px 0;
+            padding-left: 25px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            color: #555;
+            line-height: 1.7;
+        }
+        
+        /* 信息高亮框 */
+        .highlight-box {
+            background: linear-gradient(135deg, #D4D9F0 0%, #E8ECFA 100%);
+            border-left: 4px solid #4A74F3;
+            padding: 25px 30px;
+            margin: 25px 0;
+            border-radius: 8px;
+        }
+        
+        .highlight-box p {
+            margin: 0;
+            color: #333;
+            font-size: 16px;
+        }
+        
+        /* 技能网格 */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+        
+        .skill-category {
+            background-color: #f8f9fa;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 4px solid #4A74F3;
+        }
+        
+        .skill-category h4 {
+            color: #2649B2;
+            font-size: 16px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        
+        .skill-category ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .skill-category li {
+            padding-left: 20px;
+            position: relative;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        
+        .skill-category li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #4A74F3;
+            font-weight: bold;
+        }
+        
+        /* 成就卡片 */
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+        
+        .achievement-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            padding: 25px;
+            border-radius: 12px;
+            border: 2px solid #D4D9F0;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .achievement-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(70, 116, 243, 0.15);
+        }
+        
+        .achievement-card h4 {
+            color: #2649B2;
+            font-size: 17px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .achievement-card p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0;
+        }
+        
+        /* 按钮样式 */
+        .btn {
+            display: inline-block;
+            padding: 14px 35px;
+            background-color: white;
+            color: #4A74F3;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 15px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 2px solid white;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background-color: transparent;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255,255,255,0.3);
+        }
+        
+        .btn-primary {
+            background-color: #2649B2;
+            color: white;
+            border: 2px solid #2649B2;
+        }
+        
+        .btn-primary:hover {
+            background-color: #4A74F3;
+            border-color: #4A74F3;
+            color: white;
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: #2649B2;
+            border: 2px solid #2649B2;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #2649B2;
+            color: white;
+        }
+        
+        /* CTA区域 */
+        .cta-section {
+            background: linear-gradient(135deg, #4A74F3 0%, #8E7DE3 100%);
+            color: white;
+            padding: 50px 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 50px 0;
+        }
+        
+        .cta-section h3 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .cta-section p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        
+        .cta-section .btn {
+            margin: 0 10px;
+        }
+        
+        /* 语言能力条 */
+        .language-skills {
+            margin-top: 25px;
+        }
+        
+        .language-item {
+            margin-bottom: 20px;
+        }
+        
+        .language-name {
+            font-size: 16px;
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .language-level {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .language-bar {
+            height: 10px;
+            background-color: #e0e0e0;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        
+        .language-progress {
+            height: 100%;
+            background: linear-gradient(90deg, #4A74F3 0%, #8E7DE3 100%);
+            border-radius: 5px;
+            transition: width 0.3s;
+        }
+        
+        /* 页脚 */
+        .footer {
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 80px;
+            padding: 40px 30px 25px;
+            text-align: center;
+        }
+        
+        .footer p {
+            color: #bbb;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            color: #4A74F3;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+        
+        .social-links a:hover {
+            color: #8E7DE3;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            
+            .profile-name {
+                font-size: 36px;
+            }
+            
+            .profile-title {
+                font-size: 20px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .content-card {
+                padding: 30px 25px;
+            }
+            
+            .section-title {
+                font-size: 24px;
+            }
+            
+            .skills-grid,
+            .achievements-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+        
+        /* 打印样式 */
+        @media print {
+            .header, .footer, .cta-section {
+                display: none;
+            }
+            
+            body {
+                background-color: white;
+            }
+            
+            .content-card {
+                box-shadow: none;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">LI ZONGLIN</a>
+            <ul class="nav-menu">
+                <li><a href="#summary">Summary</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 个人信息头部 -->
+    <section class="profile-header">
+        <div class="profile-container">
+            <h1 class="profile-name">LI ZONGLIN</h1>
+            <p class="profile-title">Digital Marketing Specialist</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <span>584378414@qq.com</span>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <span>+86 18043612250</span>
+                </div>
+            </div>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn">Contact Me</a>
+                <a href="#" class="btn" onclick="window.print(); return false;">Download Resume</a>
+                <a href="#experience" class="btn">View Experience</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 主内容区域 -->
+    <main class="main-container">
+        <div class="content-wrapper">
+            
+            <!-- 专业摘要 -->
+            <div class="content-card" id="summary">
+                <h2 class="section-title">Professional Summary</h2>
+                <p class="text-content">
+                    Digital Marketing Specialist with premium brand leadership experience managing independent marketing operations for <span class="text-highlight">LCM and YSL</span> across Japan markets. Combines analytical expertise from cybersecurity background with marketing strategy execution. Trilingual professional with multicultural market insights and rapid adaptation capabilities essential for diverse market environments.
+                </p>
+                
+                <h3 class="section-subtitle">Core Competencies</h3>
+                <div class="competencies">
+                    <span class="competency-tag">Premium Brand Marketing</span>
+                    <span class="competency-tag">Multi-Platform Campaign Management</span>
+                    <span class="competency-tag">Cross-Cultural Consumer Analysis</span>
+                    <span class="competency-tag">Data Security in Marketing</span>
+                    <span class="competency-tag">Stakeholder Relationship Management</span>
+                </div>
+            </div>
+
+            <!-- 工作经验 -->
+            <div class="content-card" id="experience">
+                <h2 class="section-title">Professional Experience</h2>
+                
+                <!-- 职位1 -->
+                <div class="experience-item">
+                    <div class="job-header">
+                        <h3 class="job-title">Digital Marketing Senior Specialist</h3>
+                        <p class="job-company">L'Oréal Baiku, North Asia Center</p>
+                        <p class="job-period">January 2025 - Present</p>
+                    </div>
+                    
+                    <p class="text-content">
+                        Independent responsibility for LCM&YSL brand marketing operations across Japan's e-commerce ecosystem
+                    </p>
+                    
+                    <h4 class="responsibility-category">Premium Brand Campaign Leadership:</h4>
+                    <ul>
+                        <li>Execute integrated marketing campaigns across Japan's 4 major e-commerce platforms (Rakuten, EBTQ, LINE Shopping, ZOZO)</li>
+                        <li>Implement comprehensive performance tracking systems using platform-native analytics and custom Excel dashboards</li>
+                        <li>Conduct weekly performance optimization: CTR improvement, conversion funnel analysis, audience engagement enhancement</li>
+                        <li>Manage multi-platform budget allocation with focus on ROI maximization</li>
+                    </ul>
+                    
+                    <h4 class="responsibility-category">Strategic Market Analysis:</h4>
+                    <ul>
+                        <li>Analyze historical campaign performance data to optimize timing, audience segmentation, and creative effectiveness</li>
+                        <li>Develop A/B testing protocols for creative assets and targeting parameters across platforms</li>
+                        <li>Create comprehensive cross-platform performance reports integrating multiple data sources</li>
+                        <li>Collaborate with data teams to establish standardized KPI tracking across all marketing initiatives</li>
+                    </ul>
+                    
+                    <h4 class="responsibility-category">Market Intelligence & Localization:</h4>
+                    <ul>
+                        <li>Conduct quarterly Japanese consumer behavior analysis using survey data and platform insights</li>
+                        <li>Develop culturally-adapted content strategies based on regional preferences and seasonal trends</li>
+                        <li>Coordinate with regional teams to maintain brand consistency across diverse market segments</li>
+                    </ul>
+                </div>
+
+                <!-- 职位2 -->
+                <div class="experience-item">
+                    <div class="job-header">
+                        <h3 class="job-title">Digital Content Marketing Specialist</h3>
+                        <p class="job-company">L'Oréal Baiku, North Asia Content Center</p>
+                        <p class="job-period">March 2024 - January 2025</p>
+                    </div>
+                    
+                    <p class="text-content">
+                        Solo leadership responsibility for YSL brand content strategy and market expansion initiatives
+                    </p>
+                    
+                    <h4 class="responsibility-category">Cross-Cultural Brand Management:</h4>
+                    <ul>
+                        <li>Led content development projects for YSL brand involving 10+ stakeholders across China-Japan markets</li>
+                        <li>Coordinated creative asset development timelines using collaborative project management platforms</li>
+                        <li>Facilitated weekly cross-functional meetings with design, marketing, and regional brand teams</li>
+                    </ul>
+                    
+                    <h4 class="responsibility-category">Strategic Partnership Development:</h4>
+                    <ul>
+                        <li>Established content collaboration frameworks for premium brands including YSL and LANCOME</li>
+                        <li>Negotiated content sharing agreements and co-marketing opportunities with external partners</li>
+                        <li>Developed comprehensive case studies demonstrating content performance across different brand segments</li>
+                    </ul>
+                    
+                    <h4 class="responsibility-category">Large-Scale Event Execution:</h4>
+                    <ul>
+                        <li>Planned and executed brand presentation events (300+ attendees) with full logistical responsibility</li>
+                        <li>Managed stakeholder communication, vendor coordination, and post-event performance analysis</li>
+                        <li>Created presentation materials demonstrating brand impact and marketing effectiveness</li>
+                    </ul>
+                </div>
+
+                <!-- 职位3 -->
+                <div class="experience-item">
+                    <div class="job-header">
+                        <h3 class="job-title">E-commerce Promotion Specialist</h3>
+                        <p class="job-company">L'Oréal Baiku</p>
+                        <p class="job-period">August 2023 - March 2024</p>
+                    </div>
+                    
+                    <h4 class="responsibility-category">Social Media Marketing Leadership:</h4>
+                    <ul>
+                        <li>Managed comprehensive brand presence across Douyin (TikTok China), Xiaohongshu (Little Red Book), Tmall, and JD</li>
+                        <li>Developed content calendar strategies and coordinated with creative teams for consistent brand messaging</li>
+                        <li>Implemented hashtag strategies and trend analysis for content optimization and viral potential</li>
+                    </ul>
+                    
+                    <h4 class="responsibility-category">Influencer Relationship Management:</h4>
+                    <ul>
+                        <li>Built and maintained strategic relationship database with 50+ content creators and brand ambassadors</li>
+                        <li>Coordinated influencer campaign briefings and comprehensive performance tracking protocols</li>
+                        <li>Managed communication with external agency partners for campaign amplification and reach expansion</li>
+                    </ul>
+                    
+                    <h4 class="responsibility-category">Performance Analytics Leadership:</h4>
+                    <ul>
+                        <li>Created weekly social media performance reports using native platform analytics tools</li>
+                        <li>Tracked brand mention sentiment analysis and engagement quality metrics</li>
+                        <li>Analyzed competitor social media strategies and market positioning for competitive advantage</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CTA 区域 1 -->
+            <div class="cta-section">
+                <h3>Interested in Working Together?</h3>
+                <p>Let's discuss how my expertise can contribute to your team's success</p>
+                <a href="#contact" class="btn">Get in Touch</a>
+                <a href="#skills" class="btn">View My Skills</a>
+            </div>
+
+            <!-- 教育背景 -->
+            <div class="content-card" id="education">
+                <h2 class="section-title">Education & Specialized Training</h2>
+                
+                <div class="experience-item">
+                    <div class="job-header">
+                        <h3 class="job-title">Master of Cyber Criminology</h3>
+                        <p class="job-company">University of Queensland, Australia</p>
+                        <p class="job-period">2021 - 2023</p>
+                    </div>
+                    
+                    <h4 class="responsibility-category">Marketing-Relevant Expertise:</h4>
+                    <ul>
+                        <li><strong>Data Security in Digital Marketing:</strong> Understanding of consumer data protection, privacy regulations, and secure marketing practices</li>
+                        <li><strong>Digital Behavior Analysis:</strong> Advanced consumer digital footprint analysis and online behavior pattern recognition</li>
+                        <li><strong>Research Methodologies:</strong> Quantitative and qualitative research design for market analysis and consumer insights</li>
+                        <li><strong>Risk Assessment:</strong> Application of risk management principles to marketing strategy and brand protection</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <h3 class="job-title">Bachelor of Marketing</h3>
+                        <p class="job-company">Nihon University, Japan</p>
+                        <p class="job-period">2016 - 2020</p>
+                    </div>
+                    
+                    <p class="text-content">
+                        <strong>Specialization:</strong> International Marketing, Consumer Behavior Analysis, Cross-Cultural Market Research
+                    </p>
+                    <p class="text-content">
+                        <strong>Key Projects:</strong> Asia-Pacific consumer behavior studies, digital marketing campaign effectiveness analysis
+                    </p>
+                </div>
+            </div>
+
+            <!-- 技术能力 -->
+            <div class="content-card" id="skills">
+                <h2 class="section-title">Technical Capabilities</h2>
+                
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Digital Marketing Platform Expertise</h4>
+                        <ul>
+                            <li>E-commerce: Rakuten Advertising, LINE Ads Manager, ZOZO</li>
+                            <li>Social Media: Douyin Business, Xiaohongshu Brand Center, WeChat Business</li>
+                            <li>Analytics: Platform-native analytics, Excel dashboards</li>
+                            <li>Market Research: Google Trends, survey platforms, competitive analysis</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Technical & Security Skills</h4>
+                        <ul>
+                            <li>Data Analysis: Python for marketing data manipulation</li>
+                            <li>Database Management: MySQL for campaign data organization</li>
+                            <li>Data Visualization: Advanced Excel, PowerPoint</li>
+                            <li>Security-Conscious Marketing: Consumer data protection</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Cross-Cultural Project Management</h4>
+                        <ul>
+                            <li>Multi-timezone team coordination</li>
+                            <li>International campaign timeline management</li>
+                            <li>Cultural adaptation strategies</li>
+                            <li>Stakeholder communication across regions</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="section-subtitle">Language Proficiency</h3>
+                <div class="language-skills">
+                    <div class="language-item">
+                        <div class="language-name">
+                            <span>English</span>
+                            <span class="language-level">PTE Academic 70 (Oral Communication 85)</span>
+                        </div>
+                        <div class="language-bar">
+                            <div class="language-progress" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="language-item">
+                        <div class="language-name">
+                            <span>Japanese</span>
+                            <span class="language-level">JLPT N2</span>
+                        </div>
+                        <div class="language-bar">
+                            <div class="language-progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="language-item">
+                        <div class="language-name">
+                            <span>Mandarin Chinese</span>
+                            <span class="language-level">Native Speaker</span>
+                        </div>
+                        <div class="language-bar">
+                            <div class="language-progress" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="highlight-box" style="margin-top: 30px;">
+                    <p>Professional working experience in all three languages across Australia, Japan, and China</p>
+                </div>
+            </div>
+
+            <!-- 主要成就 -->
+            <div class="content-card">
+                <h2 class="section-title">Key Professional Achievements</h2>
+                
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <h4>Premium Brand Leadership</h4>
+                        <p>Successfully managed independent marketing operations for LCM and YSL brands across competitive Asian markets</p>
+                    </div>
+                    
+                    <div class="achievement-card">
+                        <h4>Cross-Cultural Expertise</h4>
+                        <p>Led marketing initiatives spanning China-Japan markets, demonstrating rapid cultural adaptation and market localization skills</p>
+                    </div>
+                    
+                    <div class="achievement-card">
+                        <h4>Large-Scale Project Management</h4>
+                        <p>Executed marketing projects involving 300+ participants with successful cross-regional coordination</p>
+                    </div>
+                    
+                    <div class="achievement-card">
+                        <h4>Strategic Partnership Development</h4>
+                        <p>Established sustainable partnerships with premium brands and 50+ content creators, driving collaborative marketing success</p>
+                    </div>
+                    
+                    <div class="achievement-card">
+                        <h4>Multi-Platform Excellence</h4>
+                        <p>Managed simultaneous campaigns across 4+ major e-commerce platforms in Japan's competitive digital marketplace</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 多元文化优势 -->
+            <div class="content-card">
+                <h2 class="section-title">Multicultural Market Advantage</h2>
+                
+                <div class="highlight-box">
+                    <p><strong>Diverse Educational Background:</strong> Unique combination of marketing strategy and cybersecurity analysis provides comprehensive understanding of modern digital marketing challenges including data protection, consumer privacy, and secure marketing practices</p>
+                </div>
+                
+                <div class="highlight-box">
+                    <p><strong>Cross-Cultural Fluency:</strong> Trilingual capabilities with professional experience across Australia, Japan, and China enabling rapid adaptation to New Zealand's multicultural consumer base</p>
+                </div>
+                
+                <div class="highlight-box">
+                    <p><strong>Research-Driven Approach:</strong> Advanced analytical methodologies from cybersecurity background applied to consumer behavior analysis and market trend identification</p>
+                </div>
+                
+                <div class="highlight-box">
+                    <p><strong>International Market Experience:</strong> Proven ability to quickly understand and adapt to new market dynamics, consumer preferences, and cultural nuances - essential for New Zealand's evolving market landscape</p>
+                </div>
+                
+                <div class="highlight-box">
+                    <p><strong>Digital Security Awareness:</strong> Understanding of data protection regulations and secure marketing practices increasingly important in New Zealand's digital marketing environment</p>
+                </div>
+            </div>
+
+            <!-- 即时价值主张 -->
+            <div class="content-card">
+                <h2 class="section-title">Immediate Value Proposition</h2>
+                
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Ready for Immediate Contribution</h4>
+                        <ul>
+                            <li>Proven ability to independently manage premium brand marketing operations</li>
+                            <li>Minimal supervision required</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Rapid Market Adaptation</h4>
+                        <ul>
+                            <li>Demonstrated track record across multiple cultural contexts</li>
+                            <li>Quick understanding of new market dynamics</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Comprehensive Skill Integration</h4>
+                        <ul>
+                            <li>Unique combination of marketing execution and data analysis</li>
+                            <li>Holistic approach to modern digital marketing challenges</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA 区域 2 -->
+            <div class="cta-section" id="contact">
+                <h3>Let's Connect and Explore Opportunities</h3>
+                <p>Ready to bring premium brand marketing expertise to your team</p>
+                <div class="cta-buttons">
+                    <a href="mailto:584378414@qq.com" class="btn">Email Me</a>
+                    <a href="tel:+8618043612250" class="btn">Call Me</a>
+                    <a href="#" class="btn" onclick="alert('LinkedIn profile link would go here'); return false;">LinkedIn Profile</a>
+                    <a href="#" class="btn" onclick="alert('Portfolio link would go here'); return false;">View Portfolio</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p>&copy; 2025 Li Zonglin. All rights reserved.</p>
+        <p>Digital Marketing Specialist | Trilingual Professional | Premium Brand Expert</p>
+        <div class="social-links">
+            <a href="#">LinkedIn</a>
+            <a href="#">Portfolio</a>
+            <a href="mailto:584378414@qq.com">Email</a>
+            <a href="#">WeChat</a>
+        </div>
+    </footer>
+</body>
+</html>
